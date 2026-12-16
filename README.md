@@ -1,8 +1,8 @@
 # Hi! I'm Idham
 
-- AI Engineer in the making · Bachelor of Computer Science (Hons.)
+- AI Engineer · Bachelor of Computer Science (Hons.)
 - Building LLM-powered applications, AI agents and automation workflows
-- Interested in prompt engineering, RAG, AI-assisted testing and putting AI into real-world use
+- Interested in AI Workflow, RAG, Agentic AI and putting AI into real-world use
 
 ---
 
